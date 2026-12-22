@@ -2310,6 +2310,7 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+<p>This curve shows how well the model separates mothers who had PPH from those who did not. The area under the curve (AUC) is [value]. An AUC of 0.5 is no better than chance, and 1 is perfect separation.</p>
 </section>
 <section id="do-predicted-risks-match-what-happened" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="do-predicted-risks-match-what-happened"><span class="header-section-number">3</span> Do predicted risks match what happened?</h2>
@@ -2323,9 +2324,22 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+<p>This graph compares the risk the model predicted with the proportion who actually had PPH. Points close to the diagonal line mean good agreement. Points below it mean the model predicted too high, and points above it mean too low (with predicted risk on the horizontal axis).</p>
 </section>
-<section id="reading-these-results-with-care" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="reading-these-results-with-care"><span class="header-section-number">4</span> Reading these results with care</h2>
+<section id="interpreting-the-findings" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="interpreting-the-findings"><span class="header-section-number">4</span> Interpreting the findings</h2>
+<p>These are associations from observational data. They don’t show that any factor causes postpartum haemorrhage.</p>
+<p><strong>Caesarean delivery</strong> was linked with higher odds of PPH. This may partly reflect the reasons for the caesarean, since bleeding risk can influence how a mother delivers. The blood-loss threshold used to define PPH may also differ between caesarean and vaginal births.</p>
+<p><strong>Referral</strong> was linked with higher odds of PPH. Referred mothers may already have had complications, so referral is better read as a warning sign than a cause.</p>
+<p><strong>Oxytocin within 1 minute</strong> was linked with lower odds of PPH, which is consistent with its recommended use for prevention.</p>
+<p><strong>Odds ratios</strong> compare the odds of PPH while holding the other factors in the model constant. An odds ratio above 1 means higher odds and below 1 means lower odds. If the 95% confidence interval includes 1, the data are also compatible with no association.</p>
+</section>
+<section id="data" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="data"><span class="header-section-number">5</span> Data</h2>
+<p>The analysis uses 1,800 deliveries across 47 counties . The data is simulated.</p>
+</section>
+<section id="reading-these-results-with-care" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="reading-these-results-with-care"><span class="header-section-number">6</span> Reading these results with care</h2>
 <p>These are links, not proof of cause. The model was checked on the same data used to build it, so it will probably do less well with new patients.</p>
 </section>
 

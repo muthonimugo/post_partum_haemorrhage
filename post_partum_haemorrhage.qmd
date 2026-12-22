@@ -125,6 +125,8 @@ anim_save("outputs/pph_auc_build.gif",
 knitr::include_graphics("outputs/pph_auc_build.gif")
 ```
 
+This curve shows how well the model separates mothers who had PPH from those who did not. The area under the curve (AUC) is \[value\]. An AUC of 0.5 is no better than chance, and 1 is perfect separation.
+
 ## Do predicted risks match what happened?
 
 Each dot is a group of mothers. The closer it is to the dashed line, the better the prediction.
@@ -148,6 +150,24 @@ anim_save("outputs/pph_calibration.gif",
                   units = "px", res = 96, renderer = gifski_renderer()))
 knitr::include_graphics("outputs/pph_calibration.gif")
 ```
+
+This graph compares the risk the model predicted with the proportion who actually had PPH. Points close to the diagonal line mean good agreement. Points below it mean the model predicted too high, and points above it mean too low (with predicted risk on the horizontal axis).
+
+## Interpreting the findings
+
+These are associations from observational data. They don't show that any factor causes postpartum haemorrhage.
+
+**Caesarean delivery** was linked with higher odds of PPH. This may partly reflect the reasons for the caesarean, since bleeding risk can influence how a mother delivers. The blood-loss threshold used to define PPH may also differ between caesarean and vaginal births.
+
+**Referral** was linked with higher odds of PPH. Referred mothers may already have had complications, so referral is better read as a warning sign than a cause.
+
+**Oxytocin within 1 minute** was linked with lower odds of PPH, which is consistent with its recommended use for prevention.
+
+**Odds ratios** compare the odds of PPH while holding the other factors in the model constant. An odds ratio above 1 means higher odds and below 1 means lower odds. If the 95% confidence interval includes 1, the data are also compatible with no association.
+
+## Data
+
+The analysis uses 1,800 deliveries across 47 counties . The data is simulated.
 
 ## Reading these results with care
 
